@@ -1,0 +1,23 @@
+no se si me dara tiempo a hacer el readme ya que voy a contrareloj
+
+Empiezo por el ultimo ejercicio, ya que es el ultimo que he terminado.
+Basicamente es un ejercicio de TCP como vimos en el tema 3.
+Se hace el tipico try con server socket, lo tienes que acpetar(al cliente) ya que es un tcp.
+Dentro el bucle while para controlar los comandos y que se quede siempre a no ser que se indique "Salir"
+Creo que lo mas interesante del ejercicio es el split del string con \\s que lo que hace es como suprimir los espacios y asi,
+lee el numero que es lo importante del comando.Al leerlo se hace unas comprobaciones de que lel numero es valido respecto al ajercicio y ya.
+
+En el ejercicio 02
+Creo 2 clases basicas de consumidor y productor con su constructor y override del run
+en cinta transportadora hago un metodo colocar paquete y debe estar sincronizado ya que si no lo esta pasa como en el
+ejemplo de la tienda y las llaves que vimos en clase.
+basicamente comprueba que si esta lleno o igual que la capacidad maxima espera hasta que se le notifique
+en retirar paquete se espera si la cinta esta vacia esperando a que el productor ponga alguna o se libere alguna y se notifica
+En el main se hacen other each(bucles) que recorran los objetos y otros para el join
+
+En el ejercicio 01
+Es un ejercicio muy basico de threads que lo unico que contiene son 2 clases basicas que son practicamente identicas menos los tiempos
+al avanzar de cada animal medidos en el run().
+El comentario es una mini chuleta que hice para aclararme y tener en cuenta los tiempos.
+Con las prisas no loq quite
+Y un main muy basico para que se haga el ejercicio
